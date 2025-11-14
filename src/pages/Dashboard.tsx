@@ -142,51 +142,59 @@ const Dashboard = () => {
 
       {/* Stats Grid */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
-        <Card className="hover:shadow-lg transition-shadow">
+        <Card className="hover:shadow-lg transition-shadow border-l-4 border-primary">
           <CardHeader className="pb-3">
-            <CardTitle className="text-sm font-medium text-muted-foreground">Total Doubts</CardTitle>
+            <CardTitle className="text-sm font-medium text-muted-foreground flex items-center gap-2">
+              <div className="p-2 bg-primary/10 rounded-lg">
+                <MessageSquare className="w-4 h-4 text-primary" />
+              </div>
+              Total Doubts
+            </CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="flex items-center gap-2">
-              <MessageSquare className="w-5 h-5 text-primary" />
-              <span className="text-3xl font-bold">{stats.totalDoubts}</span>
-            </div>
+            <span className="text-3xl font-bold text-foreground">{stats.totalDoubts}</span>
           </CardContent>
         </Card>
 
-        <Card className="hover:shadow-lg transition-shadow">
+        <Card className="hover:shadow-lg transition-shadow border-l-4 border-accent">
           <CardHeader className="pb-3">
-            <CardTitle className="text-sm font-medium text-muted-foreground">Doubts Resolved</CardTitle>
+            <CardTitle className="text-sm font-medium text-muted-foreground flex items-center gap-2">
+              <div className="p-2 bg-accent/10 rounded-lg">
+                <CheckCircle2 className="w-4 h-4 text-accent" />
+              </div>
+              Doubts Resolved
+            </CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="flex items-center gap-2">
-              <CheckCircle2 className="w-5 h-5 text-accent" />
-              <span className="text-3xl font-bold">{stats.resolvedDoubts}</span>
-            </div>
+            <span className="text-3xl font-bold text-foreground">{stats.resolvedDoubts}</span>
           </CardContent>
         </Card>
 
-        <Card className="hover:shadow-lg transition-shadow">
+        <Card className="hover:shadow-lg transition-shadow border-l-4 border-secondary">
           <CardHeader className="pb-3">
-            <CardTitle className="text-sm font-medium text-muted-foreground">Badges Earned</CardTitle>
+            <CardTitle className="text-sm font-medium text-muted-foreground flex items-center gap-2">
+              <div className="p-2 bg-secondary/10 rounded-lg">
+                <Award className="w-4 h-4 text-secondary" />
+              </div>
+              Badges Earned
+            </CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="flex items-center gap-2">
-              <Award className="w-5 h-5 text-secondary" />
-              <span className="text-3xl font-bold">{stats.badgesEarned}</span>
-            </div>
+            <span className="text-3xl font-bold text-foreground">{stats.badgesEarned}</span>
           </CardContent>
         </Card>
 
-        <Card className="hover:shadow-lg transition-shadow">
+        <Card className="hover:shadow-lg transition-shadow border-l-4 border-primary">
           <CardHeader className="pb-3">
-            <CardTitle className="text-sm font-medium text-muted-foreground">Course Progress</CardTitle>
+            <CardTitle className="text-sm font-medium text-muted-foreground flex items-center gap-2">
+              <div className="p-2 bg-primary/10 rounded-lg">
+                <TrendingUp className="w-4 h-4 text-primary" />
+              </div>
+              Course Progress
+            </CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="flex items-center gap-2">
-              <TrendingUp className="w-5 h-5 text-primary" />
-              <span className="text-3xl font-bold">{stats.courseProgress}%</span>
-            </div>
+            <span className="text-3xl font-bold text-foreground">{stats.courseProgress}%</span>
           </CardContent>
         </Card>
       </div>
@@ -199,11 +207,11 @@ const Dashboard = () => {
             <CardDescription>Get started with common tasks</CardDescription>
           </CardHeader>
           <CardContent className="flex flex-col gap-3">
-            <Button onClick={() => navigate("/my-doubts")} className="w-full justify-start gap-2">
+            <Button onClick={() => navigate("/my-doubts")} className="w-full justify-start gap-2 bg-primary hover:bg-primary/90">
               <Plus className="w-4 h-4" />
               Ask a Doubt
             </Button>
-            <Button variant="outline" onClick={() => navigate("/my-progress")} className="w-full justify-start gap-2">
+            <Button variant="outline" onClick={() => navigate("/my-progress")} className="w-full justify-start gap-2 border-primary text-primary hover:bg-primary/10">
               <TrendingUp className="w-4 h-4" />
               View Progress
             </Button>

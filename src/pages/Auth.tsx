@@ -175,13 +175,13 @@ const Auth = () => {
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-background to-muted/30 p-4">
-      <Card className="w-full max-w-md shadow-xl">
+    <div className="dark min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-900 via-blue-900 to-teal-800 p-4">
+      <Card className="w-full max-w-md shadow-2xl bg-slate-800/90 backdrop-blur border-slate-700">
         <CardHeader className="text-center">
-          <CardTitle className="text-3xl font-bold bg-gradient-hero bg-clip-text text-transparent">
-            MentorBro
+          <CardTitle className="text-3xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-teal-400">
+            BroMentor
           </CardTitle>
-          <CardDescription>Sign in to access your dashboard</CardDescription>
+          <CardDescription className="text-slate-300">Sign in to access your dashboard</CardDescription>
         </CardHeader>
         <CardContent>
           <Tabs defaultValue="signin" className="w-full">
