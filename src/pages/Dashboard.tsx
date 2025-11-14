@@ -65,7 +65,7 @@ const Dashboard = () => {
       const { data: badgesData } = await supabase
         .from("badges")
         .select("id")
-        .eq("student_id", session.user.id);
+        .eq("user_id", session.user.id);
 
       // Fetch progress
       const { data: progressData } = await supabase
@@ -75,7 +75,10 @@ const Dashboard = () => {
 
       let avgProgress = 0;
       if (progressData && progressData.length > 0) {
-        const sum = progressData.reduce((acc: number, p: any) => acc + (p.completion_percentage || 0), 0);
+        let sum = 0;
+        for (const p of (progressData as any[])) {
+          sum += (p?.completion_percentage ?? 0) as number;
+        }
         avgProgress = sum / progressData.length;
       }
 
