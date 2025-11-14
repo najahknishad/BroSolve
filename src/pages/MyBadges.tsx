@@ -46,8 +46,8 @@ const MyBadges = () => {
       const { data: badgesData } = await supabase
         .from("badges")
         .select("*")
-        .eq("student_id", session.user.id)
-        .order("earned_at", { ascending: false });
+        .eq("user_id", session.user.id)
+        .order("created_at", { ascending: false });
       setBadges(badgesData || []);
     } catch (error: any) {
       toast({

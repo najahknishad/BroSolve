@@ -105,59 +105,67 @@ const MyProgress = () => {
         {/* Engagement Metrics */}
         {engagementMetrics && (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <Card className="hover:shadow-lg transition-shadow">
+            <Card className="hover:shadow-lg transition-shadow border-l-4 border-primary">
               <CardHeader className="pb-3">
-                <CardTitle className="text-sm font-medium text-muted-foreground">Active Learning Time</CardTitle>
+                <CardTitle className="text-sm font-medium text-muted-foreground flex items-center gap-2">
+                  <div className="p-2 bg-primary/10 rounded-lg">
+                    <Clock className="w-4 h-4 text-primary" />
+                  </div>
+                  Active Learning Time
+                </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="flex items-center gap-2">
-                  <Clock className="w-5 h-5 text-primary" />
-                  <span className="text-3xl font-bold">
-                    {formatTime(engagementMetrics.total_active_time_minutes || 0)}
-                  </span>
-                </div>
+                <span className="text-3xl font-bold text-foreground">
+                  {formatTime(engagementMetrics.total_active_time_minutes || 0)}
+                </span>
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow">
+            <Card className="hover:shadow-lg transition-shadow border-l-4 border-secondary">
               <CardHeader className="pb-3">
-                <CardTitle className="text-sm font-medium text-muted-foreground">Current Streak</CardTitle>
+                <CardTitle className="text-sm font-medium text-muted-foreground flex items-center gap-2">
+                  <div className="p-2 bg-secondary/10 rounded-lg">
+                    <Flame className="w-4 h-4 text-secondary" />
+                  </div>
+                  Current Streak
+                </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="flex items-center gap-2">
-                  <Flame className="w-5 h-5 text-secondary" />
-                  <span className="text-3xl font-bold">
-                    {engagementMetrics.current_streak_days || 0} days
-                  </span>
-                </div>
+                <span className="text-3xl font-bold text-foreground">
+                  {engagementMetrics.current_streak_days || 0} days
+                </span>
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow">
+            <Card className="hover:shadow-lg transition-shadow border-l-4 border-accent">
               <CardHeader className="pb-3">
-                <CardTitle className="text-sm font-medium text-muted-foreground">Longest Streak</CardTitle>
+                <CardTitle className="text-sm font-medium text-muted-foreground flex items-center gap-2">
+                  <div className="p-2 bg-accent/10 rounded-lg">
+                    <Target className="w-4 h-4 text-accent" />
+                  </div>
+                  Longest Streak
+                </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="flex items-center gap-2">
-                  <Target className="w-5 h-5 text-accent" />
-                  <span className="text-3xl font-bold">
-                    {engagementMetrics.longest_streak_days || 0} days
-                  </span>
-                </div>
+                <span className="text-3xl font-bold text-foreground">
+                  {engagementMetrics.longest_streak_days || 0} days
+                </span>
               </CardContent>
             </Card>
 
-            <Card className="hover:shadow-lg transition-shadow">
+            <Card className="hover:shadow-lg transition-shadow border-l-4 border-primary">
               <CardHeader className="pb-3">
-                <CardTitle className="text-sm font-medium text-muted-foreground">Days Active</CardTitle>
+                <CardTitle className="text-sm font-medium text-muted-foreground flex items-center gap-2">
+                  <div className="p-2 bg-primary/10 rounded-lg">
+                    <CheckCircle2 className="w-4 h-4 text-primary" />
+                  </div>
+                  Days Active
+                </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="flex items-center gap-2">
-                  <CheckCircle2 className="w-5 h-5 text-primary" />
-                  <span className="text-3xl font-bold">
-                    {engagementMetrics.days_active || 0}
-                  </span>
-                </div>
+                <span className="text-3xl font-bold text-foreground">
+                  {engagementMetrics.days_active || 0}
+                </span>
               </CardContent>
             </Card>
           </div>

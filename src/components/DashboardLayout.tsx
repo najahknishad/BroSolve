@@ -59,7 +59,7 @@ const DashboardLayout = ({ children, userEmail, userName, notificationCount = 0 
   return (
     <div className="min-h-screen bg-background">
       {/* Topbar */}
-      <header className="sticky top-0 z-50 w-full border-b bg-card shadow-sm">
+      <header className="sticky top-0 z-50 w-full border-b bg-white shadow-sm">
         <div className="flex h-16 items-center px-4 md:px-6">
           {/* Mobile Menu Toggle */}
           <Button
@@ -137,7 +137,7 @@ const DashboardLayout = ({ children, userEmail, userName, notificationCount = 0 
       <div className="flex">
         {/* Sidebar */}
         <aside
-          className={`fixed inset-y-0 left-0 z-40 w-64 transform bg-card border-r transition-transform duration-300 ease-in-out md:relative md:translate-x-0 mt-16 md:mt-0 ${
+          className={`fixed inset-y-0 left-0 z-40 w-64 transform bg-white border-r transition-transform duration-300 ease-in-out md:relative md:translate-x-0 mt-16 md:mt-0 ${
             sidebarOpen ? "translate-x-0" : "-translate-x-full"
           }`}
         >
@@ -146,8 +146,8 @@ const DashboardLayout = ({ children, userEmail, userName, notificationCount = 0 
               <NavLink
                 key={item.to}
                 to={item.to}
-                className="flex items-center gap-3 rounded-lg px-3 py-2 text-muted-foreground transition-all hover:bg-muted hover:text-foreground"
-                activeClassName="bg-muted text-foreground font-medium"
+                className="flex items-center gap-3 rounded-lg px-3 py-2 text-muted-foreground transition-all hover:bg-accent/10 hover:text-foreground"
+                activeClassName="bg-primary/10 text-primary font-medium border-l-4 border-primary"
               >
                 <item.icon className="h-5 w-5" />
                 <span>{item.label}</span>
