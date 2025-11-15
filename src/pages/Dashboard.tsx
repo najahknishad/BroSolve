@@ -6,7 +6,7 @@ import { Badge } from "@/components/ui/badge";
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
 import DashboardLayout from "@/components/DashboardLayout";
-import { MessageSquare, Award, TrendingUp, Clock, Plus, CheckCircle2 } from "lucide-react";
+import { MessageSquare, Award, TrendingUp, Clock, Plus, CheckCircle2, HelpCircle } from "lucide-react";
 
 const Dashboard = () => {
   const navigate = useNavigate();

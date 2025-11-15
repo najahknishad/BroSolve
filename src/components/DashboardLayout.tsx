@@ -137,7 +137,7 @@ const DashboardLayout = ({ children, userEmail, userName, notificationCount = 0 
       <div className="flex">
         {/* Sidebar */}
         <aside
-          className={`fixed inset-y-0 left-0 z-40 w-64 transform bg-white border-r transition-transform duration-300 ease-in-out md:relative md:translate-x-0 mt-16 md:mt-0 ${
+          className={`fixed inset-y-0 left-0 z-40 w-64 transform bg-sidebar-background border-r border-sidebar-border transition-transform duration-300 ease-in-out md:relative md:translate-x-0 mt-16 md:mt-0 ${
             sidebarOpen ? "translate-x-0" : "-translate-x-full"
           }`}
         >
@@ -146,8 +146,8 @@ const DashboardLayout = ({ children, userEmail, userName, notificationCount = 0 
               <NavLink
                 key={item.to}
                 to={item.to}
-                className="flex items-center gap-3 rounded-lg px-3 py-2 text-muted-foreground transition-all hover:bg-accent/10 hover:text-foreground"
-                activeClassName="bg-primary/10 text-primary font-medium border-l-4 border-primary"
+                className="flex items-center gap-3 rounded-lg px-3 py-2 text-sidebar-foreground/80 transition-all hover:bg-sidebar-accent hover:text-sidebar-foreground"
+                activeClassName="bg-sidebar-accent text-sidebar-foreground font-medium"
               >
                 <item.icon className="h-5 w-5" />
                 <span>{item.label}</span>

@@ -8,7 +8,7 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
-    --background: 214 32% 96%;
+    --background: 210 40% 98%;
     --foreground: 220 9% 9%;
 
     --card: 0 0% 100%;
@@ -17,16 +17,16 @@ All colors MUST be HSL.
     --popover: 0 0% 100%;
     --popover-foreground: 220 9% 9%;
 
-    --primary: 166 100% 39%;
+    --primary: 165 100% 39%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 205 100% 40%;
+    --secondary: 204 100% 40%;
     --secondary-foreground: 0 0% 100%;
 
-    --muted: 214 32% 94%;
+    --muted: 210 40% 96%;
     --muted-foreground: 220 9% 46%;
 
-    --accent: 166 100% 39%;
+    --accent: 165 100% 39%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
@@ -34,35 +34,31 @@ All colors MUST be HSL.
 
     --border: 220 13% 91%;
     --input: 220 13% 91%;
-    --ring: 166 100% 39%;
+    --ring: 165 100% 39%;
 
     --radius: 1rem;
     
-    --gradient-hero: linear-gradient(135deg, hsl(205 100% 40%) 0%, hsl(166 100% 39%) 100%);
-    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(214 32% 98%) 100%);
+    --icon-bg: 174 44% 91%;
+    --gradient-hero: linear-gradient(135deg, hsl(204 100% 40%) 0%, hsl(165 100% 39%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%) 0%, hsl(210 40% 99%) 100%);
     --shadow-sm: 0 1px 2px 0 hsl(220 9% 9% / 0.05);
     --shadow-md: 0 4px 6px -1px hsl(220 9% 9% / 0.08);
     --shadow-lg: 0 10px 15px -3px hsl(220 9% 9% / 0.08);
     --shadow-xl: 0 20px 25px -5px hsl(220 9% 9% / 0.08);
-    --shadow-glow: 0 0 20px hsl(166 100% 39% / 0.3);
+    --shadow-card: 0 4px 12px 0 hsl(220 9% 9% / 0.08);
+    --shadow-card-hover: 0 8px 24px 0 hsl(220 9% 9% / 0.12);
+    --shadow-glow: 0 0 20px hsl(165 100% 39% / 0.3);
     
     --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 
-    --sidebar-background: 0 0% 100%;
-
-    --sidebar-foreground: 220 9% 9%;
-
-    --sidebar-primary: 166 100% 39%;
-
+    --sidebar-background: 214 52% 25%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 165 100% 39%;
     --sidebar-primary-foreground: 0 0% 100%;
-
-    --sidebar-accent: 166 100% 96%;
-
-    --sidebar-accent-foreground: 166 100% 39%;
-
-    --sidebar-border: 220 13% 91%;
-
-    --sidebar-ring: 166 100% 39%;
+    --sidebar-accent: 214 52% 30%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 214 52% 30%;
+    --sidebar-ring: 165 100% 39%;
   }
 
   .dark {
