@@ -49,17 +49,17 @@ const DashboardLayout = ({ children, userEmail, userName, notificationCount = 0 
 
   const navItems = [
     { to: "/dashboard", icon: LayoutDashboard, label: "Dashboard" },
+    { to: "/submit-doubt", icon: MessageSquare, label: "Submit Doubt" },
     { to: "/my-doubts", icon: MessageSquare, label: "My Doubts" },
-    { to: "/my-progress", icon: TrendingUp, label: "My Progress" },
-    { to: "/my-badges", icon: Award, label: "My Badges" },
-    { to: "/notifications", icon: Bell, label: "Notifications" },
+    { to: "/my-progress", icon: TrendingUp, label: "Progress" },
+    { to: "/my-badges", icon: Award, label: "Badges" },
     { to: "/settings", icon: Settings, label: "Settings" },
   ];
 
   return (
     <div className="min-h-screen bg-background">
       {/* Topbar */}
-      <header className="sticky top-0 z-50 w-full border-b bg-white shadow-sm">
+      <header className="sticky top-0 z-50 w-full border-b bg-card shadow-sm">
         <div className="flex h-16 items-center px-4 md:px-6">
           {/* Mobile Menu Toggle */}
           <Button
@@ -73,7 +73,7 @@ const DashboardLayout = ({ children, userEmail, userName, notificationCount = 0 
 
           {/* Logo */}
           <div className="flex items-center gap-2">
-            <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-hero">
+            <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary">
               <span className="text-white font-bold text-sm">B</span>
             </div>
             <h1 className="text-xl font-bold text-foreground">BroMentor</h1>

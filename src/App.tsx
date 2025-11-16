@@ -12,6 +12,8 @@ import MyBadges from "./pages/MyBadges";
 import Notifications from "./pages/Notifications";
 import Settings from "./pages/Settings";
 import StaffDashboard from "./pages/StaffDashboard";
+import DoubtChat from "./pages/DoubtChat";
+import SubmitDoubt from "./pages/SubmitDoubt";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -26,7 +28,9 @@ const App = () => (
           <Route path="/" element={<Index />} />
           <Route path="/auth" element={<Auth />} />
           <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/submit-doubt" element={<SubmitDoubt />} />
           <Route path="/my-doubts" element={<MyDoubts />} />
+          <Route path="/doubt/:doubtId" element={<DoubtChat />} />
           <Route path="/my-progress" element={<MyProgress />} />
           <Route path="/my-badges" element={<MyBadges />} />
           <Route path="/notifications" element={<Notifications />} />
