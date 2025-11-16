@@ -482,6 +482,39 @@ export type Database = {
           },
         ]
       }
+      study_logs: {
+        Row: {
+          completion_percentage: number
+          created_at: string
+          hours_studied: number
+          id: string
+          log_date: string
+          student_id: string
+          topic_studied: string
+          updated_at: string
+        }
+        Insert: {
+          completion_percentage: number
+          created_at?: string
+          hours_studied: number
+          id?: string
+          log_date: string
+          student_id: string
+          topic_studied: string
+          updated_at?: string
+        }
+        Update: {
+          completion_percentage?: number
+          created_at?: string
+          hours_studied?: number
+          id?: string
+          log_date?: string
+          student_id?: string
+          topic_studied?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
       topics: {
         Row: {
           created_at: string | null
