@@ -26,6 +26,13 @@ import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
 import DashboardLayout from "@/components/DashboardLayout";
 import { Plus, Search, Filter, MessageSquare, Clock, CheckCircle2, AlertCircle, Paperclip } from "lucide-react";
+import { z } from "zod";
+
+const doubtSchema = z.object({
+  title: z.string().min(1, "Title is required").max(200, "Title must be less than 200 characters"),
+  description: z.string().min(5, "Description must be at least 5 characters").max(2000, "Description must be less than 2000 characters"),
+  attemptedSolution: z.string().max(2000, "Attempted solution must be less than 2000 characters").optional(),
+});
 
 const MyDoubts = () => {
   const navigate = useNavigate();
@@ -128,10 +135,26 @@ const MyDoubts = () => {
   };
 
   const handleSubmitDoubt = async () => {
-    if (!formData.title || !formData.description || !formData.courseId) {
+    // Validate with zod schema
+    try {
+      doubtSchema.parse({
+        title: formData.title,
+        description: formData.description,
+        attemptedSolution: formData.hasAttempted ? formData.attemptedSolution : undefined,
+      });
+    } catch (error: any) {
       toast({
         title: "Validation Error",
-        description: "Please fill in all required fields",
+        description: error.errors[0]?.message || "Please check your input",
+        variant: "destructive",
+      });
+      return;
+    }
+
+    if (!formData.courseId) {
+      toast({
+        title: "Validation Error",
+        description: "Please select a course",
         variant: "destructive",
       });
       return;
