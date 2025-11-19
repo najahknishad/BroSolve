@@ -29,8 +29,8 @@ import { Plus, Search, Filter, MessageSquare, Clock, CheckCircle2, AlertCircle, 
 import { z } from "zod";
 
 const doubtSchema = z.object({
-  title: z.string().min(1, "Title is required").max(200, "Title must be less than 200 characters"),
-  description: z.string().min(5, "Description must be at least 5 characters").max(2000, "Description must be less than 2000 characters"),
+  title: z.string().max(200, "Title must be less than 200 characters"),
+  description: z.string().max(2000, "Description must be less than 2000 characters"),
   attemptedSolution: z.string().max(2000, "Attempted solution must be less than 2000 characters").optional(),
 });
 

@@ -9,7 +9,7 @@ import { Badge } from "@/components/ui/badge";
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
 import DashboardLayout from "@/components/DashboardLayout";
-import { ExternalLink, Flame, Trophy, Calendar as CalendarIcon, Plus, TrendingUp } from "lucide-react";
+import { ExternalLink, Flame, Trophy, Calendar as CalendarIcon, Plus, TrendingUp, AlertCircle } from "lucide-react";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 
 interface StudyLog {
@@ -231,6 +231,20 @@ const MyProgress = () => {
           <h1 className="text-3xl font-bold text-foreground">Learning Tracker</h1>
           <p className="text-muted-foreground">Track your daily progress and build consistency</p>
         </div>
+
+        {/* Notice */}
+        <Card className="border-amber-500/50 bg-amber-50 dark:bg-amber-950/20">
+          <CardContent className="pt-6">
+            <div className="flex items-start gap-3">
+              <AlertCircle className="h-5 w-5 text-amber-600 dark:text-amber-500 mt-0.5 flex-shrink-0" />
+              <div>
+                <p className="text-sm text-amber-900 dark:text-amber-100 font-medium">
+                  Live progress sync is not available due to external access restrictions. This page shows a placeholder demo of the intended design.
+                </p>
+              </div>
+            </div>
+          </CardContent>
+        </Card>
 
         {/* Go to Brototype Course Button */}
         <Card className="border-primary/20 bg-gradient-to-r from-primary/5 to-primary/10">
